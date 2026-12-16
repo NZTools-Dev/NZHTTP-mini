@@ -1,21 +1,30 @@
-# 🌐 NZHTTP-mini
+# NZHTTP Mini
 
-가볍고 빠르게 실행할 수 있는 윈도우용 미니 HTTP 서버(Portable Web Server) 프로그램입니다. 로컬 환경에서 웹 테스트나 파일 공유가 필요할 때 간편하게 사용할 수 있습니다.
+Ultra-lightweight (~250 KB) single-file **HTTP file server** for Windows, built with Pure WinAPI + GDI+ + WinSock2 — now with built-in **CLI & Native MCP (`-mcp`)** support (zero Node.js / Python required).
 
-<img width="250" height="433" alt="스크린샷 2026-08-06 202241" src="https://github.com/user-attachments/assets/ba71f78f-1d5c-43c3-be0b-2e1b28a696c1" />
+Share any local folder over LAN/Wi-Fi via QR code and mobile browser — download, upload, and stream video/audio with zero mobile app installation.
 
-<img width="666" height="919" alt="스크린샷 2026-08-06 202455" src="https://github.com/user-attachments/assets/88647167-a292-41ab-9e45-a21c0732d54b" />
+## Features
+- **Instant QR Code & Browser Sharing**: Access from any phone, tablet, or PC browser over Wi-Fi
+- **Two-Way Transfer & Streaming**: Download, multi-file upload, and `HTTP 206` Range media streaming
+- **Built-in CLI & Native MCP (`-mcp`)**: Connect directly to Claude Desktop, Cursor, Antigravity, or VS Code — see [docs/AI_MCP_GUIDE.md](docs/AI_MCP_GUIDE.md) and [docs/SKILL.md](docs/SKILL.md)
+- **Security & UTF-8**: Optional Basic Auth (ID/PW) and full UTF-8 filename support
+- **Tiny Single Portable EXE**: ~250 KB (32-bit) / ~330 KB (64-bit) — no install, no UPX packing
 
-## ✨ 주요 기능
-- 가볍고 빠른 경량 HTTP 서버
-- 설치가 필요 없는 포터블(Portable) 지원으로 어디서나 실행 가능
-- 직관적인 인터페이스와 간편한 디렉토리 공유
+## Quick MCP Setup
+```json
+{
+  "mcpServers": {
+    "nzhttp-mini": {
+      "command": "C:\\Tools\\NZHTTP_Mini.exe",
+      "args": ["-mcp"]
+    }
+  }
+}
+```
 
-## 📥 다운로드
-이 저장소의 **Releases** 메뉴 또는 파일 목록에서 최신 버전의 압축 파일을 다운로드하실 수 있습니다.
-- **Portable 버전 (`_x64.zip` / `_x86.zip`):** 압축 해제 후 곧바로 실행할 수 있습니다.
-
-## 🚀 사용 방법
-1. 프로그램을 실행합니다.
-2. 서비스할 루트 폴더 경로와 포트 번호를 지정합니다.
-3. 서버를 시작(Start)하여 로컬 혹은 네트워크에서 접속을 확인합니다.
+## Download & Links
+- **GitHub Releases**: [Latest Release (`v2.20.26.1215`)](../../releases/latest)
+- **Official Page**: https://blog.nztools.dev/p/nzhttp-mini.html?lang=en
+- **NZ Mini Server Suite (HTTP / FTP / DLNA / WebDAV)**: https://blog.nztools.dev/p/nz-mini-server.html?lang=en
+- **Support Development**: https://ko-fi.com/nztools
